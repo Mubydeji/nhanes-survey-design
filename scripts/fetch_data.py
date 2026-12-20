@@ -9,7 +9,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from nhanes_design.prepare import FILES, RAW, URL  # noqa: E402
+from nhanes_design.sources import FILES, RAW, URL  # noqa: E402
 
 SUMS = RAW / "CHECKSUMS.sha256"
 

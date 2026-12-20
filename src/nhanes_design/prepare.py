@@ -4,9 +4,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-FILES = ["DEMO_J", "BPX_J", "BPQ_J", "DIQ_J", "GHB_J"]
-URL = "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/{name}.xpt"
-RAW = Path(__file__).resolve().parents[2] / "data" / "raw"
+from .sources import FILES, RAW
+
 
 AGE_BINS = [18, 40, 60, 200]
 AGE_LABELS = ["18 to 39", "40 to 59", "60 and over"]
