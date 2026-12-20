@@ -23,8 +23,8 @@ def adults():
 
 
 def test_raw_files_match_their_checksums():
-    done = subprocess.run([  # noqa: S603 (fixed arguments, no user input)sys.executable, str(ROOT / "scripts" / "fetch_data.py"), "--verify"],
-                          capture_output=True, text=True, check=False)
+    script = str(ROOT / "scripts" / "fetch_data.py")
+    done = subprocess.run([sys.executable, script, "--verify"], capture_output=True, text=True, check=False)  # noqa: S603
     assert done.returncode == 0, done.stdout + done.stderr
 
 
