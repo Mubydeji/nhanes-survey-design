@@ -1,0 +1,25 @@
+# Manual only. Downloads the NHANES 2017 to 2018 files from the CDC and commits them with their checksums.
+name: Fetch data (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python scripts/fetch_data.py
+      - name: Commit data
+        run: |
+          git config user.name "Mubarak Adedeji"
+          git config user.email "142223037+Mubydeji@users.noreply.github.com"
+          git add data/raw
+          git commit -m "Add NHANES 2017-2018 data files and checksums" || echo "nothing to commit"
+          git push
