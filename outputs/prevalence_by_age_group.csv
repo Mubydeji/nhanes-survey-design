@@ -1,0 +1,7 @@
+group,outcome,n,percent,se,ci_low,ci_high,deff
+18 to 39,High blood pressure,1748,8.12,0.89,6.42,10.23,1.85
+18 to 39,Diabetes,1857,2.86,0.49,1.98,4.12,1.62
+40 to 59,High blood pressure,1600,36.66,3.1,30.33,43.48,6.63
+40 to 59,Diabetes,1658,14.34,1.46,11.49,17.74,2.89
+60 and over,High blood pressure,1972,64.99,1.83,60.99,68.78,2.91
+60 and over,Diabetes,2018,26.59,1.2,24.11,29.23,1.49

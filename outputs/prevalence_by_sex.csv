@@ -1,0 +1,5 @@
+group,outcome,n,percent,se,ci_low,ci_high,deff
+Female,High blood pressure,2742,32.99,1.6,29.69,36.48,3.16
+Female,Diabetes,2861,12.48,1.11,10.29,15.05,3.24
+Male,High blood pressure,2578,35.08,2.03,30.87,39.53,4.69
+Male,Diabetes,2672,14.37,0.92,12.51,16.45,1.85
