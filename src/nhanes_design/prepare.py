@@ -6,7 +6,6 @@ import pandas as pd
 
 from .sources import FILES, RAW
 
-
 AGE_BINS = [18, 40, 60, 200]
 AGE_LABELS = ["18 to 39", "40 to 59", "60 and over"]
 
