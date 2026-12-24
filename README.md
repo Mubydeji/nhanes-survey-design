@@ -1,6 +1,6 @@
-# NHANES survey design: high blood pressure and diabetes in US adults
+# Blood pressure and diabetes in US adults
 
-Survey-weighted estimates, with correct error margins, from the US NHANES 2017 to 2018 data, written in Python and tested. Built by Mubarak Adedeji. The data is public and comes from the US CDC.
+Estimates with error margins from the US health survey NHANES (2017 to 2018), written in Python and tested. Built by Mubarak Adedeji. The data is public and comes from the US CDC.
 
 ![CI](https://github.com/Mubydeji/nhanes-survey-design/actions/workflows/ci.yml/badge.svg)
 
