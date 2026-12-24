@@ -44,7 +44,7 @@ CI runs lint and the tests on Python 3.12 and 3.13, scans the whole history for 
 
 ## What this does not do
 
-I did not compare my numbers with Stata or R's survey package, because I have no Stata licence. The two internal cross-checks above test the code against itself and against standard formulas, not against another program. Someone with R can compare the tables in `outputs/` with `survey::svyciprop` using the same design (strata `SDMVSTRA`, PSU `SDMVPSU`, weight `WTMEC2YR`).
+I did not compare my numbers with Stata or R's survey package. The two internal cross-checks above test the code against itself and against standard formulas, not against another program. Someone with R can compare the tables in `outputs/` with `survey::svyciprop` using the same design (strata `SDMVSTRA`, PSU `SDMVPSU`, weight `WTMEC2YR`).
 
 ## Data and licence
 
